@@ -1,0 +1,46 @@
+
+body{
+    background-color: #0a0908;
+}
+.header-1 {
+    background-color: #f3bfca;
+    background-image: url(../img/header_pagina.jpeg);
+    min-height: 200px;
+    position: relative;
+    border-radius: 15px;
+    align-items: center;
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+}
+
+header {
+    background-color: #f4acb7;
+    margin: 10px;
+    height: 105%;
+    width: 100%;
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+    border-bottom: 4px solid #d63384;
+    transition: 0.3s;
+}
+header:hover {
+    background-color: #f7a9bb !important;
+    color: #d63384 !important;
+}
+.contenedor{
+    border-radius: 20px;
+    background-color: #e3d5ca;
+    background: rgba(255, 255, 255, 0.1); 
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+
+footer{
+    background-color: #f4acb7;
+    margin: 10px;
+    height: 105px;
+    border-radius: 20px;
+}

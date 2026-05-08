@@ -1,0 +1,9 @@
+
+.imagen2{
+    width: 70%;
+    height: 90%;
+    border-radius: 20px;
+        border-bottom: 4px solid #d63384;
+    transition: 0.3s;
+    
+}
